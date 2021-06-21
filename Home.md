@@ -4,9 +4,6 @@
 <a href="https://www.youtube.com/watch?v=zEZTya65sJE" target="_blank">
 video tour</a> of the word clock at YouTube.*
 
-<a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vQStdv3OZqONGQ3K7h9tHB2eYP5Ft4sCtjWJ84ZjRLP-8blSC_7sYkqp4zAAOey4n2pG4VfOC5HdfLr/pubhtml" target="_blank">
-Bill of Materials</a>
-
 ## Yet Another Word Clock? Why?
 
 My friend Tom and I always exchange Christmas presents.
