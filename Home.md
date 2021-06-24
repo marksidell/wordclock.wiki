@@ -30,7 +30,7 @@ get the clock to Tom in time for his birthday in March.
 
 Finishing one clock creates a strong incentive to build a second,
 to improve on all the inevitable flaws in the first.
-So it was serendipitous that my friend Doug also has a birthday in March.
+So it was serendipitous that my friend Doug's birthday is in late February.
 After that, well, Beth and I needed a clock, too.
 
 So the journey began.
