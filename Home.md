@@ -898,7 +898,7 @@ clock itself. Once you've compensated for the effect of hard iron, the
 compensation never changes.
 *Soft iron* objects move relative to the clock, and must
 be compensated for dynamically as the compass moves.
-I also chose to ignore soft iron effects.
+I chose to ignore soft iron effects.
 
 Compensating for intrinsic device errors and hard iron is pretty easy.
 You simply move the device through all possible orientations and
