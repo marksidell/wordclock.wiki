@@ -879,10 +879,19 @@ The magnetometer reports magnetic fields in three dimensions, as three
 signed integer values. The outputs vary across devices, due to sensor
 zero deviation and scale-factor errors.
 In addition, a
-compass is affected by both variation and deviation. Variation is caused by
+compass is affected by both variation and deviation.
+
+Variation is caused by
 the the differing positions of the geographic and magnetic North
-Poles, and is determined by your position on the Earth.
-I chose to ignore variation. Deviation is caused by nearby
+Poles, and is determined by your position on Earth.
+The clock uses the Python
+<a href="https://github.com/cmweiss/geomag"
+target="_blank">geomag</a>
+package to obtain
+the angle to add to the magnetic reading (the *declination*)
+to calculate true North at the clock's location.
+
+Deviation is caused by nearby
 metallic objects. *Hard iron* objects are those whose relative
 position remains constant, such as a hunk of metal attached to the
 clock itself. Once you've compensated for the effect of hard iron, the
