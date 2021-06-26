@@ -888,7 +888,7 @@ The clock uses the Python
 <a href="https://github.com/cmweiss/geomag"
 target="_blank">geomag</a>
 package to obtain
-the angle to add to the magnetic reading (the *declination*)
+the angle (the *declination*) to add to the magnetic reading
 to calculate true North at the clock's location.
 
 Deviation is caused by nearby
