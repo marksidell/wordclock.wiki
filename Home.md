@@ -1045,7 +1045,7 @@ Once an hour, the
 get-update</a> daemon
 checks S3 for a new software update
 tar file. The S3 filenames include a timestamp, which the daemon
-records as it does updates, to know when a file is available.
+records as it does updates, to know when a new file is available.
 The daemon downloads the file, verifies it
 contents by comparing a hash of the file's contents with the S3 etag,
 and then untars the file.
