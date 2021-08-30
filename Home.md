@@ -156,17 +156,6 @@ shipment:
 
 <img src="images/readytoship.jpg" alt="readytoship" width="75%"/>
 
-When I saw the photo, I happened to notice that the *T* in the second
-column of the eighth row hadn't been completely weeded. I email Brian
-to ask about it. They unpacked the panel just before it went out the
-door and pulled off that last bit of
-vinyl.
-
-Viewing a panel from a couple inches away, you can see minor
-imperfections in the cutting. But from a normal distance, the panels
-look great. The only downside is that the panels are expensive,
-which is understandable given the labor involved.
-
 ## Prototyping the Electronics
 
 The clock electronics consists of:
